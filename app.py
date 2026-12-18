@@ -46,7 +46,7 @@ except Exception:  # keeps the offline test suite usable even if the SDK is miss
 # --------------------------------------------------------------------------- #
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = str(BASE_DIR / "drone_logs.db")
-DEFAULT_VIDEO = BASE_DIR / "drone_video.mp4"
+DEFAULT_VIDEO = BASE_DIR / "drone_parking video.mp4"
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # Rough price of one frame analysis (image + prompt + JSON reply). It is an
